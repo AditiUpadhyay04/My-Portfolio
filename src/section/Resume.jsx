@@ -59,7 +59,7 @@ function Resume() {
             <div className="flex flex-wrap gap-5">
               {/* View Resume */}
               <a
-                href="/resume.pdf"
+                href="/RESUME-MERN.pdf"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 text-sm font-medium text-white transition-colors duration-300 hover:text-violet-400"
@@ -70,7 +70,7 @@ function Resume() {
 
               {/* Download Resume */}
               <a
-                href="/resume.pdf"
+                href="/RESUME-MERN.pdf"
                 download
                 className="inline-flex items-center gap-2 rounded-full border border-violet-400/30 bg-violet-400/[0.07] px-5 py-2.5 text-sm font-medium text-white transition-all duration-300 hover:border-violet-400 hover:bg-violet-400/[0.12]"
               >
