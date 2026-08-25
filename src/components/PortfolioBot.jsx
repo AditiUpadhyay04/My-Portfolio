@@ -43,15 +43,18 @@ function PortfolioBot() {
     setIsLoading(true);
 
     try {
-      const response = await fetch("https://my-portfolio-6n63.onrender.com", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
+      const response = await fetch(
+        "https://my-portfolio-6n63.onrender.com/api/chat",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({
+            message: userMessage,
+          }),
         },
-        body: JSON.stringify({
-          message: userMessage,
-        }),
-      });
+      );
 
       const data = await response.json();
 
